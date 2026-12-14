@@ -3,6 +3,7 @@
 
 _nginx_user:
   default: nginx
+  Archlinux: http
   Debian: root
 
 nginx_user: "{{ _nginx_user[ansible_facts['os_family']] | default(_nginx_user['default']) }}"
